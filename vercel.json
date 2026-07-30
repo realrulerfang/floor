@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.hyperionx.trade/",
+      "permanent": false
+    }
+  ]
+}
